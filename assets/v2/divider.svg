@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".5"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></linearGradient>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>.m { animation: m 4s cubic-bezier(.6,0,.4,1) infinite; } @keyframes m { from { transform: translateX(-240px); } to { transform: translateX(1200px); } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="0" y="11.5" width="1200" height="1" fill="url(#l)"/>
+  <rect class="m" x="0" y="10.5" width="240" height="3" rx="1.5" fill="url(#b)"/>
+  <g fill="#A78BFA"><rect x="574.0" y="9" width="6" height="6" transform="rotate(45 577.0 12)"/><rect x="597.0" y="9" width="6" height="6" transform="rotate(45 600.0 12)" fill="#22D3EE"/><rect x="620.0" y="9" width="6" height="6" transform="rotate(45 623.0 12)"/></g>
+</svg>

@@ -1,145 +1,76 @@
 <div align="center">
-  <!-- Quantum Cyberdeck Panoramic Hero Banner -->
-  <a href="https://github.com/Heebu">
-    <img src="assets/cyber_banner.jpg" width="100%" alt="Idris Adedeji // Quantum Cyberdeck Terminal" style="border-radius: 12px; box-shadow: 0 0 35px rgba(0, 240, 255, 0.35);" />
-  </a>
 
+<a href="https://github.com/Heebu">
+  <img src="assets/v2/hero.svg" width="100%" alt="Idris Adedeji: software engineer, systems builder, framework author" />
+</a>
+
+<br/><br/>
+
+<p align="center"><a href="https://my-cv-app-theta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/idris-adedeji-1b3162246/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logoColor=A78BFA" alt="LinkedIn" /></a>&nbsp;<a href="https://twitter.com/Heebu_Prime"><img src="https://img.shields.io/badge/@Heebu__Prime-0B1020?style=for-the-badge&logo=x&logoColor=E2E8F0" alt="X / Twitter" /></a>&nbsp;<a href="mailto:106799410+Heebu@users.noreply.github.com"><img src="https://img.shields.io/badge/Say_hello-0B1020?style=for-the-badge&logo=maildotru&logoColor=34D399" alt="Email" /></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=Heebu&style=for-the-badge&color=8B5CF6&label=VISITORS" alt="Profile views" /></p>
+
+<img src="assets/v2/divider.svg" width="100%" alt="" />
+
+<img src="assets/v2/terminal.svg" width="88%" alt="heebu@prime: Idris Adedeji, software engineer across mobile, web, backend and tooling. Building flart, a Flutter-style web framework in pure Dart." />
+
+</div>
+
+<br/>
+
+<h2 align="center">◆ Selected work</h2>
+<p align="center"><sub>Frameworks, platforms and systems, from the runtime layer up to the product.</sub></p>
+
+<div align="center">
+  <a href="https://github.com/Heebu/flart"><img src="assets/v2/card-flart.svg" width="49%" alt="flart: a Flutter-style web framework in pure Dart" /></a>
+  <a href="https://github.com/Heebu/ReadMore"><img src="assets/v2/card-readmore.svg" width="49%" alt="ReadMore: full-stack news platform with Flutter, Flart and Dart Frog" /></a>
+  <a href="https://github.com/Heebu/NearLinkChat"><img src="assets/v2/card-nearlink.svg" width="49%" alt="NearLinkChat: offline peer-to-peer messaging and calls" /></a>
+  <a href="https://github.com/Heebu/prime_brower"><img src="assets/v2/card-prime.svg" width="49%" alt="prime_brower: a lightweight mobile browser" /></a>
+  <a href="https://github.com/Heebu/undergraduate-api-main"><img src="assets/v2/card-undergrad.svg" width="49%" alt="undergraduate-api: an open API for students and universities" /></a>
+  <a href="https://github.com/Heebu/quik_food"><img src="assets/v2/card-quik.svg" width="49%" alt="quik: food ordering and restaurant platform" /></a>
+</div>
+
+<div align="center"><img src="assets/v2/divider.svg" width="100%" alt="" /></div>
+
+<h2 align="center">◆ Toolkit</h2>
+<p align="center"><sub>Language-agnostic by habit, Dart by home address.</sub></p>
+
+<div align="center">
+
+| Layer | Tools |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=dart,ts,js,html,css&theme=dark" height="40" alt="Dart, TypeScript, JavaScript, HTML, CSS" /> |
+| **Mobile & desktop** | <img src="https://skillicons.dev/icons?i=flutter,androidstudio,apple,linux&theme=dark" height="40" alt="Flutter, Android, iOS, Linux" /> |
+| **Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" height="40" alt="React, Next.js, Tailwind" /> |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,firebase,graphql&theme=dark" height="40" alt="Node.js, Express, Supabase, Postgres, Firebase, GraphQL" /> |
+| **Ship & operate** | <img src="https://skillicons.dev/icons?i=git,githubactions,docker,vercel,postman,figma&theme=dark" height="40" alt="Git, GitHub Actions, Docker, Vercel, Postman, Figma" /> |
+
+</div>
+
+<div align="center"><img src="assets/v2/divider.svg" width="100%" alt="" /></div>
+
+<h2 align="center">◆ Signal</h2>
+<p align="center"><sub>Refreshed twice a day by a GitHub Action.</sub></p>
+
+<div align="center">
+  <img src="assets/quantum_stats.svg" width="49%" alt="GitHub stats" />
+  <img src="assets/quantum_languages.svg" width="49%" alt="Language breakdown" />
+</div>
+
+<div align="center"><img src="assets/v2/divider.svg" width="100%" alt="" /></div>
+
+<h2 align="center">◆ Arcade</h2>
+
+<div align="center">
+  <img src="assets/v2/arcade.svg" width="100%" alt="Player 1: Heebu. Press start." />
   <br/>
-
-  <!-- Fluid Animated Wave Accent -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:00F0FF,50:7928CA,100:00FF9D&height=100&section=header" width="100%" />
-
-  <!-- Multi-Line Dynamic Holographic Typing HUD -->
-  <h1>
-    <a href="https://github.com/Heebu">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1100&color=00F0FF&center=true&vCenter=true&width=900&lines=SYSTEM.ONLINE%3A+HEEBU_PRIME+INITIALIZED_%E2%9A%A1;IDRIS+ADEDEJI+%7C%7C+FLUTTER+ENGINEER+%26+SYSTEMS+ARCHITECT;AUTHOR+OF+FLART+%5BDART+LIGHTWEIGHT+WEB+FRAMEWORK%5D;ARCHITECT+OF+NearLinkChat+%5BOFFLINE+P2P+MESH+COMMUNICATIONS%5D;SCALING+NEXT-GEN+CROSS-PLATFORM+APPLICATIONS" alt="Typing SVG" />
-    </a>
-  </h1>
-
-  <!-- Neural Comm Badges -->
-  <p align="center">
-    <a href="https://github.com/Heebu" target="_blank">
-      <img src="https://img.shields.io/badge/GITHUB_TERMINAL-060913?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=060913&border=1px_solid_%2300F0FF" alt="GitHub" />
-    </a>
-    &nbsp;
-    <a href="https://twitter.com/Heebu_Prime" target="_blank">
-      <img src="https://img.shields.io/badge/TWITTER_%2F_X-060913?style=for-the-badge&logo=x&logoColor=00F0FF&labelColor=060913" alt="Twitter / X" />
-    </a>
-    &nbsp;
-    <a href="https://www.linkedin.com/in/idris-adedeji-1b3162246/" target="_blank">
-      <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=060913" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="mailto:106799410+Heebu@users.noreply.github.com">
-      <img src="https://img.shields.io/badge/ENCRYPTED_MAIL-060913?style=for-the-badge&logo=gmail&logoColor=00FF9D&labelColor=060913" alt="Encrypted Email" />
-    </a>
-    &nbsp;
-    <a href="https://my-cv-app-theta.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/HOLODECK_CV-7928CA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=060913" alt="Interactive CV" />
-    </a>
-  </p>
-
-  <!-- Cyber Animated Pulse Divider -->
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Cyber Divider" />
-
-</div>
-
-<br/>
-
-## 🛸 `// SYSTEM_TELEMETRY.log`
-
-```yaml
-┌──[ SYSTEM OPERATOR PROTOCOL ]──────────────────────────────────────────────────┐
-│  • OPERATOR         : Idris Adedeji (Alias: Heebu_Prime)                       │
-│  • DOMAIN           : Mobile Ecosystems • Full-Stack Architecture • Networks   │
-│  • COORDINATES      : Lagos, Nigeria [Sector 01 // Earth]                      │
-│  • CORE RUNTIMES    : Flutter • Dart • React • Next.js • TypeScript • Node.js  │
-│  • SPECIALTY        : Offline P2P Mesh Protocols • High-Performance Dart Engines│
-│  • AVAILABILITY     : 🟢 Hyper-Threaded for High-Impact Venture Collaborations  │
-│  • MOTTO            : "Architecting zero-latency digital systems with finesse"  │
-└────────────────────────────────────────────────────────────────────────────────┘
-```
-
-<br/>
-
-## ⚡ `// QUANTUM_INNOVATION_DOCK`
-
-<div align="center">
-
-| Project Node | Architecture | Cyberdeck Protocol & Mission | Status | Live Terminal |
-| :--- | :--- | :--- | :---: | :---: |
-| 🌐 **[`flart`](https://github.com/Heebu/flart)** | `Dart` • `Web Engine` | Lightweight Flutter-inspired web development framework built in pure Dart | `⚡ ACTIVE R&D` | [**Inspect Repository**](https://github.com/Heebu/flart) |
-| 📡 **[`NearLinkChat`](https://github.com/Heebu/NearLinkChat)** | `Flutter` • `P2P Mesh` | Offline network application allowing local Wi-Fi voice calls & messaging with zero internet | `🟢 PRODUCTION` | [**Inspect Repository**](https://github.com/Heebu/NearLinkChat) |
-| 🚀 **[`prime_brower`](https://github.com/Heebu/prime_brower)** | `Flutter` • `Mobile` | Lightweight high-speed mobile browser engineered for high-performance browsing | `🚀 DEPLOYED` | [**Inspect Repository**](https://github.com/Heebu/prime_brower) |
-| 💼 **[`my_cv_app`](https://github.com/Heebu/my_cv_app)** | `JavaScript` • `Vercel` | Interactive full-stack curriculum vitae and developer portfolio experience | `🌐 ONLINE` | [**Launch Application**](https://my-cv-app-theta.vercel.app) |
-
-</div>
-
-<br/>
-
-## 🛰️ `// TECH_ARSENAL & WEAPONRY`
-
-<div align="center">
-
-### 📱 Mobile & Systems Engineering
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,apple,linux&theme=dark" alt="Mobile Stack" />
-</p>
-
-### 🌐 Frontend Architectures & Web Ecosystems
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark" alt="Frontend Stack" />
-</p>
-
-### ⚙️ Backend Systems, Databases & Cloud Infra
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,firebase,graphql&theme=dark" alt="Backend Stack" />
-</p>
-
-### 🛠️ DevOps, Tooling & Orchestration
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,figma,vscode&theme=dark" alt="DevOps Stack" />
-</p>
-
-</div>
-
-<br/>
-
-## 📊 `// REAL_TIME_QUANTUM_METRICS`
-
-<div align="center">
-  <!-- Quantum Telemetry Overview Card -->
-  <a href="https://github.com/Heebu">
-    <img src="assets/quantum_stats.svg" width="49%" alt="Quantum Telemetry Overview" />
-  </a>
-  &nbsp;
-  <!-- Quantum Core Languages Matrix -->
-  <a href="https://github.com/Heebu">
-    <img src="assets/quantum_languages.svg" width="49%" alt="Quantum Language Matrix" />
-  </a>
-</div>
-
-<br/>
-
-## 🏆 `// SYSTEM_HONORS & TROPHIES`
-
-<div align="center">
-  <img src="https://github-profile-trophies.vercel.app/?username=Heebu&theme=tokyonight&no-frame=true&margin-w=12&margin-h=12&column=7" alt="GitHub Trophies" />
-</div>
-
-<br/>
-
-## 👾 `// CONTRIBUTION_SNAKE_MATRIX`
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Heebu/Heebu/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Grid Snake Animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Heebu/Heebu/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Heebu/Heebu/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Heebu/Heebu/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+  </picture>
 </div>
 
 <br/>
 
 <div align="center">
-  <!-- Waving Gradient Wave Footer -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:00FF9D,50:7928CA,100:00F0FF&height=90&section=footer" width="100%" />
-
-  <sub>⚡ Powered by Quantum Circuitry & Continuous Integration // Built with Precision for <b>Heebu</b> ⚡</sub>
+  <img src="assets/v2/footer.svg" width="100%" alt="Let's build something that ships." />
 </div>
